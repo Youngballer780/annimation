@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        /* .section:hover{
+            margin-right: 0;
+             transition-duration: 2500ms;
+            background-color: red;
+            padding: 15px;
+            transition-property: background-color,margin-right, padding;
+        } */
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+               
+        @keyframes section{
+               0%{background-color: blueviolet;left: 100px; top: 100px;}
+               30%{background-color: red;left: 200px; top: 200px;}
+               45%{background-color: green;left: 300px; top: 45px;}
+               
+        }
+.section{
+            margin-right: 100px;
+            background-color: yellow;
+            padding: 10px;
+            width: 60%;
+            height: 4em;
+            border-radius: 12px;
+            animation-name: section;
+            animation-timing-function:linear ;
+            animation-iteration-count: infinite;
+            animation-duration: 4s;
+            animation-delay: 2s;
+            position: relative;
+        }
+    
+    </style>
+</head>
+<body>
+    <div class="section">hello world</div>
+</body>
+</html> 
